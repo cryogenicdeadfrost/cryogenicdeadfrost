@@ -15,7 +15,7 @@
 
 ## About
 
-I build stuff close to the metal and occasionally regret it. I might just kms if I did another run at C/C++ lol I hate myself so much man.
+I build stuff close to the metal and occasionally regret it. I might just kms if I did another run at C/C++ lol I hate myself so much man. Autisism
 
 Most of my work ends up somewhere around low-level systems, networking, distributed systems, and ML infrastructure. I like figuring out what the nice abstractions are hiding, then messing with the layer underneath.
 
@@ -26,6 +26,8 @@ I’m usually more interested in making something actually work than making it s
 **Systems** — C, C++, Rust, Zig, low-level tooling and the occasional questionable systems experiment.
 
 **Distributed stuff** — ZeroMQ, raw sockets, epoll, io_uring, networking and things.
+
+
 **ML systems** — Training loops, infrastructure, and building things from scratch
 
 **Typed stuff** — OCaml, Dune, Lwt, Async.
